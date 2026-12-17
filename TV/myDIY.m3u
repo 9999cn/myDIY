@@ -175,14 +175,15 @@ http://192.168.10.1:8888/rtp/239.11.0.185:1025
 
 
 
-#EXTINF:-1 tvg-id="广东卫视4K" tvg-name="广东卫视4K" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/广东卫视.WEBP",广东卫视4K
-http://192.168.10.1:8888/rtp/239.11.0.193:1025
-#EXTINF:-1 tvg-id="北京卫视4K" tvg-name="北京卫视4K" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/北京卫视.WEBP",北京卫视4K
-http://192.168.10.1:8888/rtp/239.11.0.191:1025
+
 #EXTINF:-1 tvg-id="广东卫视4K" tvg-name="广东卫视4K" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/广东卫视.WEBP",广东卫视4K-30M
 http://192.168.10.1:8888/rtp/239.11.0.194:1025
 #EXTINF:-1 tvg-id="北京卫视4K" tvg-name="北京卫视4K" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/北京卫视.WEBP",北京卫视4K-30M
 http://192.168.10.1:8888/rtp/239.11.0.192:1025
+#EXTINF:-1 tvg-id="广东卫视4K" tvg-name="广东卫视4K" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/广东卫视.WEBP",广东卫视4K
+http://192.168.10.1:8888/rtp/239.11.0.193:1025
+#EXTINF:-1 tvg-id="北京卫视4K" tvg-name="北京卫视4K" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/北京卫视.WEBP",北京卫视4K
+http://192.168.10.1:8888/rtp/239.11.0.191:1025
 #EXTINF:-1 tvg-id="深圳卫视4K" tvg-name="深圳卫视4K" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/深圳卫视.WEBP",深圳卫视4K
 http://192.168.10.1:8888/rtp/239.11.0.195:1025
 #EXTINF:-1 tvg-id="湖南卫视4K" tvg-name="湖南卫视4K" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/湖南卫视.WEBP",湖南卫视4K
@@ -685,21 +686,16 @@ https://php.946985.filegear-sg.me/mytv265.php?id=SMS
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=adcab9e8e5644ff35f04e4035cc6ad3b:d8e879e108a96fde6537c1b679c369b5
 https://php.946985.filegear-sg.me/mytv265.php?id=CJTV
-#EXTINF:-1 tvg-id="无线卫星亚洲台" tvg-name="無線衛星亞洲台" tvg-logo="https://smart.946985.filegear-sg.me/logo/TVBS亞洲台.png" group-title="myTVSuper",TVBS亞洲台
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ad7b06658e8a36a06def6b3550bde35c:b672f89570a630abb1d2abb5030e6303
-https://php.946985.filegear-sg.me/mytv265.php?id=CTS1
-#EXTINF:-1 tvg-id="创世电视" tvg-name="創世電視" tvg-logo="https://smart.946985.filegear-sg.me/logo/创世电视.png" group-title="myTVSuper",創世電視
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=adef00c5ba927d01642b1e6f3cedc9fb:b45d912fec43b5bbd418ea7ea1fbcb60
-https://php.946985.filegear-sg.me/mytv265.php?id=CRE
 #EXTINF:-1 tvg-id="POPC" tvg-name="PopC" tvg-logo="https://smart.946985.filegear-sg.me/logo/PopC.png" group-title="myTVSuper",PopC
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=221591babff135a71961d09399d2c922:c80ca4c7b801a76a07179dfb7debb57d
 https://php.946985.filegear-sg.me/mytv265.php?id=POPC
+#EXTINF:-1 tvg-id="无线卫星亚洲台" tvg-name="無線衛星亞洲台" tvg-logo="https://smart.946985.filegear-sg.me/logo/TVBS亞洲台.png" group-title="myTVSuper",TVBS亞洲台
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ad7b06658e8a36a06def6b3550bde35c:b672f89570a630abb1d2abb5030e6303
+https://php.946985.filegear-sg.me/mytv265.php?id=CTS1
 #EXTINF:-1 tvg-id="无线卫星新闻台" tvg-name="無線衛星新聞台" tvg-logo="https://smart.946985.filegear-sg.me/logo/TVBS新聞.png" group-title="myTVSuper",TVBS新聞台
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -740,41 +736,6 @@ https://php.946985.filegear-sg.me/mytv265.php?id=CARI
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5423a982f9b417dad069478d71ea68c1:2e455eab6685c37ef443b1414c7332a5
 https://php.946985.filegear-sg.me/mytv265.php?id=INDO
-#EXTINF:-1 tvg-id="MYTVSUPER18台" tvg-name="myTV SUPER 18台" tvg-logo="https://smart.946985.filegear-sg.me/logo/MytvSuper.png" group-title="myTVSuper",myTV SUPER 18台
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=72de7d0a1850c8d40c5bdf9747a4ca7c:4967537ff0bc8209277160759de4adef
-https://php.946985.filegear-sg.me/mytv265.php?id=C18
-#EXTINF:-1 tvg-id="MYTVSUPER直播足球2台" tvg-name="myTV SUPER直播足球2台" tvg-logo="https://smart.946985.filegear-sg.me/logo/MytvSuper.png" group-title="myTVSuper",myTV SUPER 直播足球2台
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=024f2733fb9afad23490149c601ce47c:034db34d56263c79c7f41448f2a6cfc1
-https://php.946985.filegear-sg.me/mytv265.php?id=EVT2
-#EXTINF:-1 tvg-id="MYTVSUPER直播足球3台" tvg-name="myTV SUPER直播足球3台" tvg-logo="https://smart.946985.filegear-sg.me/logo/MytvSuper.png" group-title="myTVSuper",myTV SUPER 直播足球3台
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=84f456002b780253dab5534e9713323c:65aeb769264f41037cec607813e91bae
-https://php.946985.filegear-sg.me/mytv265.php?id=EVT3
-#EXTINF:-1 tvg-id="MYTVSUPER直播足球4台" tvg-name="myTV SUPER直播足球4台" tvg-logo="https://smart.946985.filegear-sg.me/logo/MytvSuper.png" group-title="myTVSuper",myTV SUPER直播足球4台
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=848d6d82c14ffd12adf4a7b49afdc978:3221125831a2f980139c34b35def3b0d
-https://php.946985.filegear-sg.me/mytv265.php?id=EVT4
-#EXTINF:-1 tvg-id="MYTVSUPER直播足球5台" tvg-name="myTV SUPER直播足球5台" tvg-logo="https://smart.946985.filegear-sg.me/logo/MytvSuper.png" group-title="myTVSuper",myTV SUPER 直播足球5台
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=54700d7a381b80ae395a312e03a9abeb:7c68d289628867bf691b42e90a50d349
-https://php.946985.filegear-sg.me/mytv265.php?id=EVT5
-#EXTINF:-1 tvg-id="MYTVSUPER直播足球6台" tvg-name="myTV SUPER直播足球6台" tvg-logo="https://smart.946985.filegear-sg.me/logo/MytvSuper.png" group-title="myTVSuper",myTV SUPER 直播足球6台
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e069fc056280e4caa7d0ffb99024c05a:d3693103f232f28b4781bbc7e499c43a
-https://php.946985.filegear-sg.me/mytv265.php?id=EVT6
-#EXTINF:-1 tvg-id="MYTVSUPER直播足球7台" tvg-name="myTV SUPER直播足球7台" tvg-logo="https://smart.946985.filegear-sg.me/logo/MytvSuper.png" group-title="myTVSuper",myTV SUPER 直播足球7台
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a81a757b16a3d431d4365d81f07f07:292f2fdc2002e8346cd2c18af4a3a4bc
-https://php.946985.filegear-sg.me/mytv265.php?id=EVT7
 #EXTINF:-1 tvg-id="ZOOMOO" tvg-name="ZooMoo" tvg-logo="https://smart.946985.filegear-sg.me/logo/ZooMoo.png" group-title="myTVSuper",ZooMoo
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -905,17 +866,52 @@ https://php.946985.filegear-sg.me/mytv265.php?id=GLBT
 https://php.946985.filegear-sg.me/mytv265.php?id=DOCV
 #EXTINF:-1 tvg-id="WILDSTUFF" tvg-name="Wild Stuff" tvg-logo="https://smart.946985.filegear-sg.me/logo/PulseDocumentaries.png" group-title="myTVSuper",Pulse Documentaries
 https://php.946985.filegear-sg.me/mytv265.php?id=PULS
-#EXTINF:-1 tvg-id="THAT'S70S" tvg-name="that's 70s" tvg-logo="https://smart.946985.filegear-sg.me/logo/NOW70s.png" group-title="myTVSuper",that's 70s
+#EXTINF:-1 tvg-id="THAT'S70S" tvg-name="that's 70s" tvg-logo="https://iptv.yang-1989.xyz/logo/that's%2070s.webp" group-title="myTVSuper",that's 70s
 https://php.946985.filegear-sg.me/mytv265.php?id=NOW7
-#EXTINF:-1 tvg-id="THAT'S80S" tvg-name="that's 80s" tvg-logo="https://smart.946985.filegear-sg.me/logo/NOW80s.png" group-title="myTVSuper",that's 80s
+#EXTINF:-1 tvg-id="THAT'S80S" tvg-name="that's 80s" tvg-logo="https://iptv.yang-1989.xyz/logo/that's%2080s.webp" group-title="myTVSuper",that's 80s
 https://php.946985.filegear-sg.me/mytv265.php?id=NOW8
-#EXTINF:-1 tvg-id="THAT'S90S00S" tvg-name="that's 90s00s" tvg-logo="https://smart.946985.filegear-sg.me/logo/NOW90s00s.png" group-title="myTVSuper",that's 90s00s
+#EXTINF:-1 tvg-id="THAT'S90S00S" tvg-name="that's 90s00s" tvg-logo="https://iptv.yang-1989.xyz/logo/that's%2090s.webp" group-title="myTVSuper",that's 90s00s
 https://php.946985.filegear-sg.me/mytv265.php?id=NOW9
-#EXTINF:-1 tvg-id="THAT'SROCK" tvg-name="that's Rock" tvg-logo="https://smart.946985.filegear-sg.me/logo/NOWROCK.png" group-title="myTVSuper",that's Rock
+#EXTINF:-1 tvg-id="THAT'SROCK" tvg-name="that's Rock" tvg-logo="https://iptv.yang-1989.xyz/logo/that's%20Rock.webp" group-title="myTVSuper",that's Rock
 https://php.946985.filegear-sg.me/mytv265.php?id=NOWR
 #EXTINF:-1 tvg-id="CONCERTO" tvg-name="Concerto" tvg-logo="https://smart.946985.filegear-sg.me/logo/Concerto.png" group-title="myTVSuper",Concerto
 https://php.946985.filegear-sg.me/mytv265.php?id=CONC
 
+#EXTINF:-1 tvg-id="MYTVSUPER18台" tvg-name="myTV SUPER 18台" tvg-logo="https://smart.946985.filegear-sg.me/logo/MytvSuper.png" group-title="myTVSuper",myTV SUPER 18台
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=72de7d0a1850c8d40c5bdf9747a4ca7c:4967537ff0bc8209277160759de4adef
+https://php.946985.filegear-sg.me/mytv265.php?id=C18
+#EXTINF:-1 tvg-id="MYTVSUPER直播足球2台" tvg-name="myTV SUPER直播足球2台" tvg-logo="https://smart.946985.filegear-sg.me/logo/MytvSuper.png" group-title="myTVSuper",myTV SUPER 直播足球2台
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=024f2733fb9afad23490149c601ce47c:034db34d56263c79c7f41448f2a6cfc1
+https://php.946985.filegear-sg.me/mytv265.php?id=EVT2
+#EXTINF:-1 tvg-id="MYTVSUPER直播足球3台" tvg-name="myTV SUPER直播足球3台" tvg-logo="https://smart.946985.filegear-sg.me/logo/MytvSuper.png" group-title="myTVSuper",myTV SUPER 直播足球3台
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=84f456002b780253dab5534e9713323c:65aeb769264f41037cec607813e91bae
+https://php.946985.filegear-sg.me/mytv265.php?id=EVT3
+#EXTINF:-1 tvg-id="MYTVSUPER直播足球4台" tvg-name="myTV SUPER直播足球4台" tvg-logo="https://smart.946985.filegear-sg.me/logo/MytvSuper.png" group-title="myTVSuper",myTV SUPER直播足球4台
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=848d6d82c14ffd12adf4a7b49afdc978:3221125831a2f980139c34b35def3b0d
+https://php.946985.filegear-sg.me/mytv265.php?id=EVT4
+#EXTINF:-1 tvg-id="MYTVSUPER直播足球5台" tvg-name="myTV SUPER直播足球5台" tvg-logo="https://smart.946985.filegear-sg.me/logo/MytvSuper.png" group-title="myTVSuper",myTV SUPER 直播足球5台
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=54700d7a381b80ae395a312e03a9abeb:7c68d289628867bf691b42e90a50d349
+https://php.946985.filegear-sg.me/mytv265.php?id=EVT5
+#EXTINF:-1 tvg-id="MYTVSUPER直播足球6台" tvg-name="myTV SUPER直播足球6台" tvg-logo="https://smart.946985.filegear-sg.me/logo/MytvSuper.png" group-title="myTVSuper",myTV SUPER 直播足球6台
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e069fc056280e4caa7d0ffb99024c05a:d3693103f232f28b4781bbc7e499c43a
+https://php.946985.filegear-sg.me/mytv265.php?id=EVT6
+#EXTINF:-1 tvg-id="MYTVSUPER直播足球7台" tvg-name="myTV SUPER直播足球7台" tvg-logo="https://smart.946985.filegear-sg.me/logo/MytvSuper.png" group-title="myTVSuper",myTV SUPER 直播足球7台
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a81a757b16a3d431d4365d81f07f07:292f2fdc2002e8346cd2c18af4a3a4bc
+https://php.946985.filegear-sg.me/mytv265.php?id=EVT7
 
 
 

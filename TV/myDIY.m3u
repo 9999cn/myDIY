@@ -177,8 +177,12 @@ http://192.168.10.1:8888/rtp/239.11.0.185:1025
 
 #EXTINF:-1 tvg-id="广东卫视4K" tvg-name="广东卫视4K" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/广东卫视.WEBP",广东卫视4K
 http://192.168.10.1:8888/rtp/239.11.0.193:1025
+#EXTINF:-1 tvg-id="北京卫视4K" tvg-name="北京卫视4K" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/北京卫视.WEBP",北京卫视4K
+http://192.168.10.1:8888/rtp/239.11.0.191:1025
 #EXTINF:-1 tvg-id="广东卫视4K" tvg-name="广东卫视4K" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/广东卫视.WEBP",广东卫视4K-30M
 http://192.168.10.1:8888/rtp/239.11.0.194:1025
+#EXTINF:-1 tvg-id="北京卫视4K" tvg-name="北京卫视4K" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/北京卫视.WEBP",北京卫视4K-30M
+http://192.168.10.1:8888/rtp/239.11.0.192:1025
 #EXTINF:-1 tvg-id="深圳卫视4K" tvg-name="深圳卫视4K" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/深圳卫视.WEBP",深圳卫视4K
 http://192.168.10.1:8888/rtp/239.11.0.195:1025
 #EXTINF:-1 tvg-id="湖南卫视4K" tvg-name="湖南卫视4K" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/湖南卫视.WEBP",湖南卫视4K
@@ -189,10 +193,6 @@ http://192.168.10.1:8888/rtp/239.11.0.201:1025
 http://192.168.10.1:8888/rtp/239.11.0.202:1025
 #EXTINF:-1 tvg-id="东方卫视4K" tvg-name="东方卫视4K" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/东方卫视.WEBP",东方卫视4K
 http://192.168.10.1:8888/rtp/239.11.0.203:1025
-#EXTINF:-1 tvg-id="北京卫视4K" tvg-name="北京卫视4K" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/北京卫视.WEBP",北京卫视4K
-http://192.168.10.1:8888/rtp/239.11.0.191:1025
-#EXTINF:-1 tvg-id="北京卫视4K" tvg-name="北京卫视4K" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/北京卫视.WEBP",北京卫视4K-30M
-http://192.168.10.1:8888/rtp/239.11.0.192:1025
 #EXTINF:-1 tvg-id="四川卫视4K" tvg-name="四川卫视4K" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/四川卫视.WEBP",四川卫视4K
 http://192.168.10.1:8888/rtp/239.11.0.204:1025
 #EXTINF:-1 tvg-id="山东卫视4K" tvg-name="山东卫视4K" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/山东卫视.WEBP",山东卫视4K
@@ -201,12 +201,11 @@ http://192.168.10.1:8888/rtp/239.11.0.205:1025
 http://192.168.10.1:8888/rtp/239.10.0.45:1025
 #EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/深圳卫视.WEBP",深圳卫视超清
 http://192.168.10.1:8888/rtp/239.10.0.52:1025
+http://192.168.10.1:8888/rtp/239.10.0.132:1025
 #EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/湖南卫视.WEBP",湖南卫视高清
 http://192.168.10.1:8888/rtp/239.10.0.115:1025
 #EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/北京卫视.WEBP",北京卫视高清
 http://192.168.10.1:8888/rtp/239.10.0.131:1025
-#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/深圳卫视.WEBP",深圳卫视高清
-http://192.168.10.1:8888/rtp/239.10.0.132:1025
 #EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/东方卫视.WEBP",上海东方卫视
 http://192.168.10.1:8888/rtp/239.10.0.183:1025
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/浙江卫视.WEBP",浙江卫视高清
@@ -215,6 +214,10 @@ http://192.168.10.1:8888/rtp/239.10.0.179:1025
 http://192.168.10.1:8888/rtp/239.10.0.180:1025
 #EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/东南卫视.WEBP",福建东南卫视
 http://192.168.10.1:8888/rtp/239.10.0.77:1025
+#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/海南卫视.WEBP",海南卫视高清
+http://192.168.10.1:8888/rtp/239.11.0.172:1025
+#EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/三沙卫视.WEBP",海南三沙卫视
+http://192.168.10.1:8888/rtp/239.11.0.177:1025
 #EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/河北卫视.WEBP",河北卫视高清
 http://192.168.10.1:8888/rtp/239.10.0.79:1025
 #EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/河南卫视.WEBP",河南卫视高清
@@ -264,10 +267,6 @@ http://192.168.10.1:8888/rtp/239.11.0.196:1025
 http://192.168.10.1:8888/rtp/239.11.0.197:1025
 #EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/兵团卫视.PNG",新疆兵团卫视
 http://192.168.10.1:8888/rtp/239.11.0.198:1025
-#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/海南卫视.WEBP",海南卫视高清
-http://192.168.10.1:8888/rtp/239.11.0.172:1025
-#EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/三沙卫视.WEBP",海南三沙卫视
-http://192.168.10.1:8888/rtp/239.11.0.177:1025
 #EXTINF:-1 tvg-id="金鹰纪实" tvg-name="金鹰纪实" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/湖南卫视.WEBP",湖南金鹰纪实
 http://192.168.10.1:8888/rtp/239.10.0.206:1025
 #EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" group-title="卫视频道" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/卫视/湖南卫视.WEBP",湖南金鹰卡通

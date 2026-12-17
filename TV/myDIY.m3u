@@ -622,7 +622,7 @@ https://php.946985.filegear-sg.me/mytv265.php?id=SSPT
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=c91c296ef6c46b3f2af1da257553bd17:d6e92d5e594f6f8e494a6e1c9df75298
 https://php.946985.filegear-sg.me/mytv265.php?id=CCOC
-#EXTINF:-1 tvg-id="美亚电影台" tvg-name="美亞電影台" tvg-logo="https://smart.946985.filegear-sg.me/logo/美亞電影台.png" group-title="myTVSuper",美亞電影台
+#EXTINF:-1 tvg-id="美亚电影台" tvg-name="美亞電影台" tvg-logo="https://raw.githubusercontent.com/9999cn/myDIY/refs/heads/main/TV/logo/香港/美亚电影台.WEBP" group-title="myTVSuper",美亞電影台
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=c5d6f2afbd6b276312b0471a653828e1:ecbbb4a3ffa2200ae69058e20e71e91b
@@ -870,7 +870,7 @@ https://php.946985.filegear-sg.me/mytv265.php?id=PULS
 https://php.946985.filegear-sg.me/mytv265.php?id=NOW7
 #EXTINF:-1 tvg-id="THAT'S80S" tvg-name="that's 80s" tvg-logo="https://iptv.yang-1989.xyz/logo/that's%2080s.webp" group-title="myTVSuper",that's 80s
 https://php.946985.filegear-sg.me/mytv265.php?id=NOW8
-#EXTINF:-1 tvg-id="THAT'S90S00S" tvg-name="that's 90s00s" tvg-logo="https://iptv.yang-1989.xyz/logo/that's%2090s.webp" group-title="myTVSuper",that's 90s00s
+#EXTINF:-1 tvg-id="THAT'S90S00S" tvg-name="that's 90s00s" tvg-logo="https://iptv.yang-1989.xyz/logo/that's%2090s00s.webp" group-title="myTVSuper",that's 90s00s
 https://php.946985.filegear-sg.me/mytv265.php?id=NOW9
 #EXTINF:-1 tvg-id="THAT'SROCK" tvg-name="that's Rock" tvg-logo="https://iptv.yang-1989.xyz/logo/that's%20Rock.webp" group-title="myTVSuper",that's Rock
 https://php.946985.filegear-sg.me/mytv265.php?id=NOWR
